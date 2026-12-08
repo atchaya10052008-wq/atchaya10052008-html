@@ -1,0 +1,232 @@
+<!-- 🌸 GITHUB PROFILE README | PREMIUM PINK THEME 🌸 -->
+
+<!-- ==================== BANNER ==================== -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20To%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=Welcome%20To%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20To%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="Profile Banner"/>
+</picture>
+
+<!-- ==================== INTRO ==================== -->
+
+<h1 align="center">
+  Hey there, I'm [Atchaya J] 👋
+</h1>
+
+<h3 align="center">
+  💗 [B.Tech AI&DS] | [DATA SCIENTIST] | Lifelong Learner
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+Developer+%F0%9F%92%BB;Always+Learning+New+Technologies;Building+Ideas+Into+Reality+%F0%9F%8C%B8" alt="Typing SVG"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" alt="Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile Views"/>
+</p>
+
+---
+
+<!-- ==================== ABOUT ME ==================== -->
+
+<h2 align="center">🌷 About Me</h2>
+
+<table align="center" border="0">
+<tr>
+<td width="65%" valign="middle">
+
+### Hey! Nice to meet you! 💕
+
+- 🎓 I'm currently studying **[B.Tech AI&DS]**.
+- 💻 Passionate about **[Pyhton,java]**.
+- 🌱 Currently learning **[JAVA]**.
+- 🔭 Working on **[DAILY SMART MANAGEMENT OF DIABETICS PATIENT]**.
+- 🎯 My goal is to become a **[DATA SCIENTIST]**.
+- 💡 I love solving problems and building projects.
+- 📚 Always excited to learn something new.
+- 💌 Feel free to connect and collaborate!
+
+**✨ Motto:** Keep Learning, Keep Growing!
+
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="[YOUR_PROFILE_IMAGE_URL]" width="220" alt="Profile Image"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+
+<h2 align="center">💻 Tech Stack & Tools</h2>
+
+<p align="center">
+  <b>Languages</b>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,html,css" alt="Programming Languages"/>
+</p>
+
+<p align="center">
+  <b>Frameworks & Technologies</b>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,react,nodejs,bootstrap,mysql,mongodb" alt="Frameworks"/>
+</p>
+
+<p align="center">
+  <b>Tools & Platforms</b>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,linux" alt="Developer Tools"/>
+</p>
+
+---
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&theme=default&bg_color=FFF5FA&title_color=EF93C4&icon_color=FF69B4&text_color=555555&border_color=F8BBD0&border_radius=15&include_all_commits=true" alt="GitHub Stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&theme=default&bg_color=FFF5FA&title_color=EF93C4&text_color=555555&border_color=F8BBD0&border_radius=15" alt="Top Languages"/>
+</p>
+
+---
+
+<!-- ==================== STREAK STATS ==================== -->
+
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=default&background=FFF5FA&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=EF93C4&currStreakNum=FF69B4&sideNums=FF69B4&dates=888888&border=F8BBD0&border_radius=15" alt="GitHub Streak"/>
+</p>
+
+---
+
+<!-- ==================== ACTIVITY GRAPH ==================== -->
+
+<h2 align="center">🌸 Contribution Activity</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=FFF5FA&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=false&border_color=F8BBD0&radius=12" width="100%" alt="Contribution Activity Graph"/>
+</p>
+
+---
+
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+
+<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/[ATCHAYA J]/[ATCHAYA J]/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
+</p>
+
+<!--
+  GitHub Action Setup:
+
+  Create:
+  .github/workflows/snake.yml
+
+  Add this workflow:
+
+  name: Generate Contribution Snake
+
+  on:
+    schedule:
+      - cron: "0 0 * * *"
+    workflow_dispatch:
+
+  permissions:
+    contents: write
+
+  jobs:
+    generate:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Generate Snake
+          uses: Platane/snk@v3
+          with:
+            github_user_name: ${{ github.repository_owner }}
+            outputs: |
+              dist/github-contribution-grid-snake.svg
+        - name: Push Snake
+          uses: crazy-max/ghaction-github-pages@v4
+          with:
+            target_branch: output
+            build_dir: dist
+          env:
+            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+-->
+
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+<h2 align="center">💌 Let's Connect & Collaborate</h2>
+
+<p align="center">
+  I'm always open to connecting with developers, sharing ideas,
+  and exploring exciting opportunities!
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/[https://www.linkedin.com/in/atchaya-j-2b3237385?utm_source=share_via&utm_content=profile&utm_medium=member_android]">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+ 
+  </a>
+
+  <a href="mailto:[ atchaya10052008@gmail.com]">
+    <img src="https://img.shields.io/badge/Email-Contact-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+---
+
+<!-- ==================== SUPPORT ==================== -->
+
+<h2 align="center">💖 Support My Work</h2>
+
+<p align="center">
+  If you like my projects, consider giving them a ⭐.
+  Your support motivates me to keep creating!
+</p>
+
+<p align="center">
+  <a href="https://github.com/[Atchaya J]?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+  </a>
+</p>
+
+---
+
+<!-- ==================== FOOTER ==================== -->
+
+<h3 align="center">
+  🌸 Thanks for Visiting My Profile! 🌸
+</h3>
+
+<p align="center">
+  <i>"Dream big, work hard, stay consistent, and never stop learning."</i>
+</p>
+
+<p align="center">
+  💗 Made with love by [Atchaya J] 💗
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=120&section=footer&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" width="100%" alt="Pink Waving Footer"/>
+</picture>
+
+<!-- END OF README -->
